@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Henry Drogosz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">HENRY<span>DROGOSZ</span></a>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <h1>Get In <span>Touch</span></h1>
+    <p>Have a project in mind? Let's create something together.</p>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid fade-in">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h2>Let's Connect</h2>
+          <p>
+            I'm always open to discussing new projects, creative ideas, or opportunities
+            to collaborate. Feel free to reach out through any of the channels below.
+          </p>
+          <ul class="contact-details">
+            <li>
+              <div class="icon">&#9993;</div>
+              <div class="detail-text">
+                <span>Email</span>
+                <a href="mailto:henrydrogosz@gmail.com">henrydrogosz@gmail.com</a>
+              </div>
+            </li>
+            <li>
+              <div class="icon">&#9742;</div>
+              <div class="detail-text">
+                <span>Phone</span>
+                <p>(312)-316-4757</p>
+              </div>
+            </li>
+            <li>
+              <div class="icon">&#9881;</div>
+              <div class="detail-text">
+                <span>LinkedIn</span>
+                <a href="https://www.linkedin.com/in/henry-drogosz-34389a377/" target="_blank" rel="noopener">linkedin.com/in/henry-drogosz</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" action="#" method="POST">
+          <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div>
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project inquiry">
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Henry Drogosz. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

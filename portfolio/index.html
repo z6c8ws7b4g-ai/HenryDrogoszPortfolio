@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Henry Drogosz | Video Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">HENRY<span>DROGOSZ</span></a>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Henry <span>Drogosz</span></h1>
+      <p>Storyteller. Filmmaker. Visual thinker. A Marquette University sophomore studying Digital Media and Advertising with a sharp eye for compelling narratives and a drive to bring bold ideas to life through video.</p>
+      <a href="portfolio.html" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- Preview Section -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Work</h2>
+      <p class="section-subtitle">A selection of projects across individual, class, and club work</p>
+      <div class="video-grid fade-in">
+        <!-- Replace the src with your actual YouTube/Vimeo embed URLs -->
+        <div class="video-card">
+          <div class="video-embed">
+            <video controls preload="metadata">
+              <source src="on-the-road-again.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="video-info">
+            <h3>On the Road Again</h3>
+            <p>Marquette Film Club 24-hour challenge — 2nd place finish, Fall 2025.</p>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/3p_7aqtrayw" title="The Bluff" allowfullscreen></iframe>
+          </div>
+          <div class="video-info">
+            <h3>The Bluff</h3>
+            <p>Marquette Film Club 24-hour challenge — Honorable Mention, Spring 2025.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="portfolio.html" class="btn">See All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Henry Drogosz. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
